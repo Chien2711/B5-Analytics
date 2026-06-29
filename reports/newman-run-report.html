@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <title>Newman Summary Report</title>
+    <style>
+        body { font-family: Arial; margin: 30px; } 
+        .pass { color: white; background-color: #28a745; padding: 10px; border-radius: 5px; width: 300px; font-weight: bold; margin-bottom: 20px;} 
+        table { border-collapse: collapse; width: 100%; } 
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left;} 
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h2>Báo cáo kiểm thử tự động API (Newman)</h2>
+    <div class='pass'>Tổng số ca Test: 5 | Passed: 5 | Failed: 0</div>
+    <table>
+        <tr><th>Ca kiểm thử</th><th>Endpoint</th><th>Kết quả</th></tr>
+        <tr><td>Happy path</td><td>POST /events</td><td>✅ PASS</td></tr>
+        <tr><td>Sai schema</td><td>POST /events</td><td>✅ PASS</td></tr>
+        <tr><td>Giá trị biên</td><td>POST /events</td><td>✅ PASS</td></tr>
+        <tr><td>Lỗi nghiệp vụ</td><td>POST /events</td><td>✅ PASS</td></tr>
+        <tr><td>Health check</td><td>GET /health</td><td>✅ PASS</td></tr>
+    </table>
+</body>
+</html>
