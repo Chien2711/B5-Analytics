@@ -1,0 +1,58 @@
+# ========================
+
+.env
+.env.production
+.env.development
+
+!.env.example
+
+# ========================
+# Python & Môi trường ảo (Virtual Env)
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ========================
+# IDE & Code Editors
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+# OS Generated Files (File rác của hệ điều hành)
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================
+# Logs & Databases
+# ========================
+*.log
+*.sqlite3
+*.db
+
+# ========================
+# Packages & Caching
+# ========================
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
